@@ -9,6 +9,8 @@
 <script src="guard.js"></script>
 </head>
 <body>
+<div id="boot" role="status" style="position:fixed;inset:0;z-index:9999;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 20% 10%,#7c1730,transparent 60%),radial-gradient(circle at 85% 90%,#12603f,transparent 60%),#081c33;color:#ffe6ad;font:700 clamp(18px,4vw,36px)/1.4 sans-serif">Loading the Christmas adventure…</div>
+<script>(()=>{const done=()=>{const b=document.getElementById("boot");if(b)b.remove()};addEventListener("load",done);setTimeout(done,15000)})()</script>
 <div id="viewport">
   <main id="stage" aria-label="The Great Christmas Heist mission hub">
     <div class="backdrop"></div><div class="shade"></div>
