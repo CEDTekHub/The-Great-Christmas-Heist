@@ -1,7 +1,7 @@
 /* The Great Christmas Heist. Copyright 2026 CedTEKHub. All rights reserved. Play online only; copying or re-hosting is not permitted. */
 'use strict';
 (()=>{
- const hosts=['cedtekhub.github.io'],site='';
+ const hosts=['cedtekhub.github.io'],site='https://cedventuresineduspark.blogspot.com/';
  const local=['localhost','127.0.0.1'].includes(location.hostname);
  let framed=false;try{framed=window.top!==window.self}catch(e){framed=true}
  const from=(()=>{try{return new URL((location.ancestorOrigins&&location.ancestorOrigins[0])||document.referrer).hostname}catch(e){return''}})();
