@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="author" content="CedTEKHub"><meta name="theme-color" content="#081c33"><title>EduSPARK • The Great Christmas Heist</title>
+<meta name="robots" content="noindex">
+<meta name="copyright" content="© 2026 CedTEKHub. All rights reserved.">
+<link rel="stylesheet" href="game.css">
+<script src="guard.js"></script>
+</head>
+<body>
+<div id="viewport">
+  <main id="stage" aria-label="The Great Christmas Heist mission hub">
+    <div class="backdrop"></div><div class="shade"></div>
+    <img class="decor outer" data-img="outer_gold_frame" alt="">
+    <img class="decor holly left" data-img="holly_left" alt=""><img class="decor holly right" data-img="holly_right" alt="">
+    <img class="decor snowbank" data-img="foreground_snow" alt="">
+    <div id="snow" aria-hidden="true"></div>
+    <header class="hero">
+      <img class="character santa" data-img="santa" alt="">
+      <img class="character boy" data-img="detective_boy" alt=""><img class="character girl" data-img="detective_girl" alt="">
+      <img class="brand" data-img="eduspark_plate" alt="EduSPARK">
+      <img class="game-logo" data-img="main_game_logo" alt="The Great Christmas Heist">
+      <img class="operation" data-img="operation_ribbon" alt="Operation: Save Christmas">
+      <div class="header-status"><span id="storyLabel"></span><span class="keys"><img data-img="golden_key" alt=""> <span id="keyCount">0 / 5</span></span></div>
+      <div class="header-team"><span id="activeTeam"></span><span id="activeScore"></span></div>
+    </header>
+    <section id="missions" class="mission-grid" aria-label="Choose a mission"></section>
+    <div class="lower">
+      <div class="grade-panel">
+        <img class="grade-bg" data-img="grade_selection_panel" alt="">
+        <div class="grade-label">Choose your grade</div>
+        <div class="grade-buttons"><button class="grade g5" data-grade="5" aria-pressed="true">Grade 5</button><button class="grade g6" data-grade="6" aria-pressed="false">Grade 6</button></div>
+      </div>
+      <div class="progress-panel"><img data-img="golden_key" alt=""><div><strong id="missionKeyLabel">Mission keys</strong><button id="vaultButton" class="hub-vault-btn" hidden>Open Christmas Vault</button><div id="keySlots"></div></div></div>
+      <div class="team-panel"><strong>Current team</strong><div id="teamChips"></div></div>
+    </div>
+    <nav id="nav" aria-label="Game controls"></nav>
+    <p id="credit">Created by <strong>CedTEKHub</strong></p>
+    <button id="toWelcome" type="button">‹ Welcome page</button>
+    <section id="welcome" aria-labelledby="welcomeTitle" hidden>
+      <img class="decor outer" data-img="outer_gold_frame" alt="">
+      <img class="w-santa" data-img="santa" alt=""><img class="w-boy" data-img="detective_boy" alt=""><img class="w-girl" data-img="detective_girl" alt="">
+      <img class="w-brand" data-img="eduspark_plate" alt="EduSPARK"><img class="w-logo" data-img="main_game_logo" alt="The Great Christmas Heist">
+      <div class="w-card">
+        <h1 id="welcomeTitle">Welcome, Detectives!</h1>
+        <p class="w-story">Someone has locked Santa’s Christmas Vault! Solve five English missions, win five golden keys and save Christmas.</p>
+        <p class="w-label" id="welcomeGradeLabel">Choose your grade</p>
+        <div class="w-grades" role="group" aria-labelledby="welcomeGradeLabel"><button type="button" class="g5" data-wgrade="5">Grade 5</button><button type="button" class="g6" data-wgrade="6">Grade 6</button></div>
+        <button type="button" id="welcomeStart"></button>
+        <div class="w-links"><button type="button" data-wnav="instructions"><img data-img="icon_instructions" alt="">How to Play</button><button type="button" data-wnav="teams" class="w-teacher"><img data-img="icon_teams" alt="">Team Setup</button><button type="button" data-wnav="fullscreen"><img data-img="icon_fullscreen" alt="">Full Screen</button></div>
+      </div>
+      <p class="w-credit">Created by <strong>CedTEKHub</strong></p>
+    </section>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="overlay" hidden>
+      <section id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" tabindex="-1">
+        <div class="modal-decor"></div>
+        <header class="modal-header"><div><h1 id="dialogTitle"></h1><p id="dialogSubtitle"></p></div><div id="dialogActions"></div><button class="icon-only" id="closeDialog" aria-label="Close window"><img data-img="icon_close" alt=""></button></header>
+        <div id="dialogBody" class="dialog-body"></div>
+      </section>
+    </div>
+  </main>
+</div>
+<script>if(!window.HEIST_BLOCKED)document.write('<script src="game.js"><\/script>')</script>
+</body></html>
